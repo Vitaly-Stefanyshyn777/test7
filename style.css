@@ -35,6 +35,25 @@ body {
   text-decoration: none;
 }
 
+.nav {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.nav-toggle img {
+  width: 28px;
+  height: 28px;
+}
+
 /* GROUP SECTION */
 
 .group {
@@ -136,7 +155,7 @@ body {
   border-collapse: collapse;
   background: #141a2b;
   border-radius: 12px;
-  overflow: hidden;
+  overflow-x: auto;
   border-top: 1px solid #2e3644;
 }
 
@@ -234,6 +253,8 @@ td {
 
 .history {
   background: linear-gradient(90deg, #0b1d26, #1c0f1f);
+  margin: 40px 0px;
+  border-radius: 15px;
 }
 
 .history-container {
@@ -320,6 +341,7 @@ td {
   color: #fff;
   display: flex;
   justify-content: center;
+  border-radius: 15px;
 }
 
 .contact-header {
@@ -355,6 +377,7 @@ td {
   display: flex;
   gap: 50px;
   align-items: flex-start;
+  align-items: center;
 }
 
 .contact-form {
@@ -362,6 +385,8 @@ td {
   display: flex;
   flex-direction: column;
   gap: 15px;
+  padding: 15px;
+  width: 100%;
 }
 
 .contact-fields {
@@ -457,6 +482,7 @@ button:hover {
 .footer-text {
   color: #fff;
   font-size: 14px;
+  width: fit-content;
 }
 
 .footer-wrapper {

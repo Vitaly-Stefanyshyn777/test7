@@ -1,6 +1,8 @@
 const popup = document.getElementById("popup");
 const closePopup = document.querySelector(".popup-close");
 
+const navToggle = document.querySelector(".nav-toggle");
+const nav = document.querySelector(".nav");
 const ticketBtns = document.querySelectorAll(".btn, .group-btn");
 
 ticketBtns.forEach(btn => {
@@ -24,8 +26,19 @@ document.querySelectorAll(".nav-list a").forEach(link => {
     document.querySelector(id).scrollIntoView({
       behavior: "smooth"
     });
+    if (nav.classList.contains("open")) {
+      nav.classList.remove("open");
+      navToggle?.setAttribute("aria-expanded", "false");
+    }
   });
 });
+
+if (navToggle && nav) {
+  navToggle.addEventListener("click", () => {
+    const isOpen = nav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(isOpen));
+  });
+}
 
 
 const form = document.querySelector(".contact-form");

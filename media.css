@@ -32,9 +32,50 @@
     gap: 15px;
   }
 
+  .header {
+    position: relative;
+  }
+
+  .nav-toggle {
+    display: block;
+    width: fit-content;
+
+    padding: 0;
+    cursor: pointer;
+  }
+
+  .nav-toggle img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    right: 15px;
+    left: 15px;
+    background: #0b0f1a;
+    padding: 25px;
+    border-radius: 0 0 15px 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  }
+
+  .nav.open {
+    display: block;
+  }
+
   .nav-list {
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-list li {
+    width: 100%;
+  }
+
+  .nav-list a {
+    padding: 10px 0;
   }
 
   .group {
@@ -133,5 +174,123 @@
 
   .contact h2 {
     font-size: 26px;
+  }
+}
+
+@media (max-width: 375px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .header {
+    padding: 18px;
+    flex-direction: row;
+    gap: 12px;
+    justify-content: space-between;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .group {
+    padding: 60px 0 40px;
+    min-height: auto;
+    background-position: center 60%;
+  }
+
+  .group-container {
+    margin-left: 0;
+    align-items: flex-start;
+    padding: 0 12px;
+  }
+
+  .group-title {
+    font-size: 26px;
+  }
+
+  .group-description,
+  .group-concert {
+    font-size: 13px;
+  }
+
+  .group-btn {
+    width: 100%;
+    max-width: none;
+  }
+
+  .concert {
+    padding: 30px 0;
+    gap: 70px;
+  }
+
+  .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .table-wrapper table {
+    min-width: 340px;
+  }
+
+  th,
+  td {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .members-container {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .history-container {
+    padding: 30px 0;
+  }
+
+  .history-main {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .history-photo-wrapper {
+    width: 100%;
+    height: auto;
+  }
+
+  .history-photo {
+    height: auto;
+  }
+
+  .history-extra {
+    gap: 15px;
+  }
+
+  .contact {
+    padding: 30px 0;
+  }
+
+  .contact-wrapper {
+    flex-direction: column;
+  }
+
+  .input-row {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .map-card iframe {
+    min-height: 200px;
+  }
+
+  .footer {
+    padding: 20px 0;
+  }
+
+  .footer-wrapper {
+    flex-direction: column;
+    gap: 10px;
   }
 }
