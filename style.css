@@ -224,11 +224,6 @@ td {
   color: #b9b9b9;
 }
 
-/* #inner {
-  margin-right: 70px;
-  margin-left: 70px;
-} */
-
 .members-photo {
   border-radius: 15px 15px 0 0;
   width: 300px;
@@ -315,7 +310,6 @@ td {
 
 .history-extra .last-p {
   width: 100%;
-  margin: 0;
 }
 
 /* CONTACT SECTION */
@@ -457,6 +451,7 @@ button:hover {
   display: flex;
   align-items: center;
   width: 100%;
+  justify-content: center;
 }
 
 .footer-text {
