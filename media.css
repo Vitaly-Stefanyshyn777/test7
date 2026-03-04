@@ -42,6 +42,14 @@
 
     padding: 0;
     cursor: pointer;
+    border: none;
+    background: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .nav-toggle:hover,
+  .nav-toggle:active {
+    background: none;
   }
 
   .nav-toggle img {
@@ -50,19 +58,29 @@
   }
 
   .nav {
-    display: none;
-    position: absolute;
-    top: 72px;
-    right: 15px;
-    left: 15px;
+    display: block;
+    position: fixed;
+    width: 100%;
+    top: 65px;
+    left: 0;
+    right: 0;
     background: #0b0f1a;
     padding: 25px;
     border-radius: 0 0 15px 15px;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    transform: translateY(-20px);
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease;
+    z-index: 1000;
   }
 
   .nav.open {
-    display: block;
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
   }
 
   .nav-list {

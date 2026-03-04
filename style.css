@@ -533,6 +533,23 @@ button:hover {
   z-index: 999;
 }
 
+.no-scroll {
+  overflow: hidden;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lock-scroll {
+  overflow: hidden;
+}
+
+html.no-scroll {
+  overflow: hidden;
+  height: 100%;
+}
+
 .popup.active {
   display: flex;
 }
