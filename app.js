@@ -128,11 +128,11 @@ form?.addEventListener("submit", async (event) => {
 
   if (!nameInput.reportValidity() || !emailInput.reportValidity() || !messageInput.reportValidity()) return;
 
+  const params = new URLSearchParams({ name, email, message });
+
   try {
-    const response = await fetch("https://example.com/send", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ name, email, message }),
+    const response = await fetch(`https://example.com/send?${params.toString()}`, {
+      method: "GET",
     });
     if (!response.ok) throw new Error("Request failed");
     form.reset();
